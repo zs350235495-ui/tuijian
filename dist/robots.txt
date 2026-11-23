@@ -8,6 +8,7 @@ Allow: /assets/
 Allow: /go/
 Allow: /go.html
 Disallow: /api/
+Disallow: /cdn-cgi/
 
 # Mainstream AI & Search Engine Crawlers
 User-agent: GPTBot
