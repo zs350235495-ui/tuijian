@@ -46,6 +46,7 @@ export default defineConfig({
         articlesEnterpriseLoadBalancing: resolve(__dirname, 'articles/enterprise-multi-line-load-balancing-airport-ladder-2026.html'),
         articlesMultiNetwork: resolve(__dirname, 'articles/2026-airport-ladder-multi-network-guide.html'),
         articlesRemoteDev: resolve(__dirname, 'articles/2026-airport-ladder-remote-dev-guide.html'),
+        articlesV2raynDuanlian: resolve(__dirname, 'articles/2026-v2rayn-duanlian-ai-jiedian-zhinan.html'),
         articlesIndex: resolve(__dirname, 'articles/index.html')
       }
     }
