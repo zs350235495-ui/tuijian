@@ -47,6 +47,7 @@ export default defineConfig({
         articlesMultiNetwork: resolve(__dirname, 'articles/2026-airport-ladder-multi-network-guide.html'),
         articlesRemoteDev: resolve(__dirname, 'articles/2026-airport-ladder-remote-dev-guide.html'),
         articlesV2raynDuanlian: resolve(__dirname, 'articles/2026-v2rayn-duanlian-ai-jiedian-zhinan.html'),
+        articlesJichangtujianWending: resolve(__dirname, 'articles/2026-jichangtujian-gaoxingjiabi-v2rayn-wending-zhinan.html'),
         articlesIndex: resolve(__dirname, 'articles/index.html')
       }
     }

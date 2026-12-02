@@ -4,8 +4,8 @@ Allow: /
 Allow: /css/
 Allow: /js/
 Allow: /assets/
-# AFF Redirection Routes (Allow crawling to read <meta name="robots" content="noindex, nofollow"> without Blocked by robots.txt warnings)
-Allow: /go/
+# 禁止搜索引擎爬虫顺着 302 中转路径爬出站外，锁住站内权重
+Disallow: /go/
 Allow: /go.html
 Disallow: /api/
 Disallow: /cdn-cgi/
